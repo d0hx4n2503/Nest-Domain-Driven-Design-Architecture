@@ -1,11 +1,19 @@
 {
   "name": "nest-backend-ddd",
-  "version": "1.0.0",
+  "version": "0.0.1",
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "prepare": "husky",
+    "prepack": "npm run build",
+    "changeset": "changeset",
+    "version": "changeset version"
   },
   "author": "",
-  "license": "ISC"
+  "license": "ISC",
+  "devDependencies": {
+    "@changesets/cli": "^2.31.1",
+    "husky": "^9.1.7"
+  }
 }
