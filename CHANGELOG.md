@@ -1,5 +1,11 @@
 # nest-backend-ddd
 
+## 0.0.2
+
+### Patch Changes
+
+- Add common module helpers, auth guard, interceptors, constants and exception filter to support shared NestJS behavior.
+
 ## 0.0.1
 
 ### Patch Changes
